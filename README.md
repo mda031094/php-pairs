@@ -1,5 +1,7 @@
 # php-pairs
 
+something
+
 [![github action status](https://github.com/hexlet-components/php-pairs/workflows/PHP%20CI/badge.svg)](../../actions)
 
 Functions for working with Pairs.
